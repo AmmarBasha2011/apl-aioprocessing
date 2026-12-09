@@ -3,7 +3,7 @@
  "package": "aioprocessing",
  "version": "1.0.0",
  "title": "مكتبة aioprocessing للغة APL",
- "description": "مكتبة aioprocessing للغة APL. كلمات عربية للغة APL تلف حزمة aioprocessing.",
+ "description": "دمج multiprocessing مع asyncio بأسماء عربية: العمليات وتجمعها، والانتظار غير المتزامن لنتائجها.",
  "entry": "aioprocessing_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
