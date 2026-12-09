@@ -1,20 +1,20 @@
 {
-  "name": "aioprocessing",
-  "package": "aioprocessing",
-  "version": "1.0.0",
-  "title": "مكتبة aioprocessing — مكتبة aioprocessing للغة APL للغة APL",
-  "description": "مكتبة aioprocessing للغة APL. كلمات عربية للغة APL تلف حزمة aioprocessing.",
-  "entry": "aioprocessing_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aioprocessing"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aioprocessing"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aioprocessing"
+ "name": "aioprocessing",
+ "package": "aioprocessing",
+ "version": "1.0.0",
+ "title": "مكتبة aioprocessing للغة APL",
+ "description": "مكتبة aioprocessing للغة APL. كلمات عربية للغة APL تلف حزمة aioprocessing.",
+ "entry": "aioprocessing_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aioprocessing"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aioprocessing"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aioprocessing"
 }
